@@ -18,7 +18,7 @@ flowchart LR
     G -->|Missing or insufficient evidence| I[Do not promote]
 ```
 
-The Python research prototype separates historical data handling, research screening, simulated execution, and evidence-based promotion. A read-only data adapter is distinct from simulated portfolio execution.
+The AI-assisted Python research prototype separates historical data handling, research screening, simulated execution, and evidence-based promotion. A read-only data adapter is distinct from simulated portfolio execution.
 
 ## Historical data integrity
 
@@ -49,6 +49,6 @@ Development folds are not independent proof. Multiple candidate searches increas
 
 ## Software verification
 
-A later recorded regression run reported 724 passing tests. A separate read-only integration check passed 10 of 10 authorized requests, but the independent coverage requirement was not satisfied. Regression tests and connectivity checks verify software behavior, not investment performance.
+Recorded offline suite milestones reported 137 and 324 passing tests, followed by 712, 719 and 724 in the later audit/readiness sequence. Earlier failed checks, corrections, scoped reviewer evidence and synthetic accounting results remain visible in [Engineering verification](engineering.md). A separate read-only integration check passed 10 of 10 authorized requests, but the independent coverage requirement was not satisfied. Regression tests and connectivity checks verify software behavior, not investment performance.
 
-The public showcase reports aggregate observations only. It is not an executable trading release.
+The complete exploratory portfolio evidence is published as an anonymized 200-row table; all other released evaluation records are sanitized aggregates and reported selected comparison metrics. See the [evidence inventory](evidence-inventory.md). It is not an executable trading release.

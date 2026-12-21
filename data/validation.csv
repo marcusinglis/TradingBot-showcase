@@ -1,0 +1,4 @@
+checkpoint,development_books_audited,synthetic_stress_books_reconciled,qualified_strategies,regression_tests_passing,read_only_requests_passing,read_only_requests_total,complete_window_a,instruments_window_a,complete_window_b,instruments_window_b
+Frozen audit,128,112,0,712,,,,,,
+Data-rights check,128,112,0,719,,,,,,
+Read-only integration,,,0,724,10,10,9,200,14,200

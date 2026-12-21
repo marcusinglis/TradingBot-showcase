@@ -1,0 +1,8 @@
+checkpoint,passing_tests,failed_tests_reported,scope,evidence_type
+Early independent review,94,3,offline review,recorded completion report
+First correction,126,,locked regression suite,recorded completion report
+M1 final,137,0,local simulator regression suite,recorded completion report
+M2 final,324,0,locked regression suite,recorded completion report
+Frozen audit,712,,regression suite,recorded status summary
+Data-rights check,719,,regression suite,recorded status summary
+Read-only integration,724,,regression suite,recorded status summary

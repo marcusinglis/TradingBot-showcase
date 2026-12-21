@@ -1,0 +1,5 @@
+study,configurations_evaluated,preliminary_win_rate_ge_60_pct,preliminary_profit_factor_ge_1_5,statistical_screen_passed,full_development_hurdles_passed,independent_qualifiers,original_candidates_reassessed,reversed_nonpositive_expectancy,deteriorated,within_5_basis_points
+Original,4750,394,610,0,0,0,,,,
+32 instruments,4750,389,379,0,0,0,85,67,16,2
+100 instruments,4750,168,217,0,0,0,85,78,7,0
+200 instruments,4750,225,305,0,0,0,85,79,6,0

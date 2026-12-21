@@ -1,0 +1,2 @@
+workload_instruments,feature_observations,replay_events,total_seconds,daily_feature_p95_ms,scanner_p95_ms,admission_snapshot_p95_ms,admission_final_p95_ms,replay_event_p95_ms,peak_rss_kib,previous_replay_seconds,corrected_replay_seconds,confirmed_fills_each_run
+100,33200,3503,23.00,0.131,0.242,2.016,3.148,2.579,193972,4.47,13.08,3

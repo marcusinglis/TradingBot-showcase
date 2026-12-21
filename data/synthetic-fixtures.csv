@@ -1,0 +1,4 @@
+profile,hypothetical_starting_equity_usd,favorable_fixture_ending_equity_usd,overnight_gap_ending_equity_usd,confirmed_fills_per_fixture,fees_per_fixture_usd
+Baseline,60,60.16945,59.67245,4,0.00158
+Balanced,60,60.34121,59.34021,4,0.00318
+Aggressive,60,60.68242,58.68042,4,0.00636

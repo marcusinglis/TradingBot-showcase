@@ -1,0 +1,3 @@
+example,starting_equity_per_fold_usd,fold_count,closed_trades_aggregate,win_rate_pct,profit_factor,summed_marked_net_pnl_usd,mean_fold_return_pct_derived
+A,500,8,159,53.46,1.749,58.92,1.473
+B,60,8,154,65.58,1.636,2.20,0.458333
